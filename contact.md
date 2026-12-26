@@ -1,3 +1,10 @@
+---
+layout: default
+title: "Request a Hotel Amenity Catalog Quotation | Yunastral"
+description: "Send item, specification, quantity and destination port for a firm FOB quotation within 12 hours, plus a free logo mockup. WhatsApp +86 173 1450 0480."
+canonical: "https://www.yunastral.com/contact"
+---
+
 # Contact & Quotation
 
 Tell us the product, quantity and destination — our sales team replies with a quotation within 12 hours, plus a free logo mockup if you need custom branding.
@@ -20,7 +27,7 @@ Tell us the product, quantity and destination — our sales team replies with a 
 
 ## What to Include in Your Inquiry
 
-Not sure of the quantity? Estimate annual usage, three-month stock and first order with the [Amenity Consumption Calculator](./calculator.md), then send us the figures.
+Not sure of the quantity? Estimate annual usage, three-month stock and first order with the [Amenity Consumption Calculator](/calculator-methodology.html), then send us the figures.
 
 To get a firm FOB quotation with carton dimensions and lead time, send us:
 
@@ -46,4 +53,4 @@ For stock items bought by the carton, just tell us the item and the quantity.
 
 ---
 
-[← Back to Home](./README.md) · [Wholesale FAQ](./faq.md) · [OEM & Custom Logo](./oem.md)
+[← Back to Home](/) · [Wholesale FAQ](/faq.html) · [OEM & Custom Logo](/oem.html)

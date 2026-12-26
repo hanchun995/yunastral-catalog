@@ -1,3 +1,10 @@
+---
+layout: default
+title: "Disposable Hotel Room Supplies — Towels, Seat Covers | Yunastral"
+description: "Made-to-order non-woven bath towels, toilet seat covers, bin liners and laundry bags from our Yangzhou workshop. 5,000 pcs per item."
+canonical: "https://www.yunastral.com/disposable-hotel-supplies"
+---
+
 # Other Hotel Supplies
 
 **Made to order — quoted against your specification.** No fixed SKUs in this category: send the size, weight, material and packing you use today, or a sample, and we quote line by line against it with a pre-production sample before bulk.
@@ -26,4 +33,4 @@ Disposable room supplies are made to order in our own workshop, from 5,000 pcs p
 4. Quantity per item
 5. Destination port
 
-[← Full catalog](./index.md) · [Hotel Linen & Bedding](./linen.md) · [Back to Home](../README.md)
+[← Full catalog](/products/index.html) · [Hotel Linen & Bedding](/products/linen.html) · [Back to Home](/)

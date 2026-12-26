@@ -1,3 +1,10 @@
+---
+layout: default
+title: "Guest Amenity Kits Manufacturer — 14 Series | Yunastral"
+description: "14 hotel guest amenity kit series: dental, shaving, comb, shower cap, vanity and soap in film, kraft, card-box and stone-paper packaging. Custom logo MOQ 5,000 pcs."
+canonical: "https://www.yunastral.com/guest-amenity-kits"
+---
+
 # Guest Amenity Kits
 
 Dental, shaving, comb, shower cap, vanity and sewing kits — one artwork system across pouch, box and bottle. Every series can be produced with your hotel logo and private label from 5,000 pcs per item.
@@ -80,7 +87,7 @@ Translucent frosted soft-film pouches with black labels — dental kits A–F, c
 - **MOQ:** 5,000 pcs per item
 - **Carton:** 2,000–5,000 pcs/ctn
 
-## Navy & Gold Box Amenity Kit Series
+## Navy & Gold Box Amenity Kit Series {#navy--gold-box-amenity-kit-series}
 
 Matte navy boxes with gold HOTEL foil — 8 g toothbrush + herbal toothpaste, comb, shaving, vanity, shower cap and 20 g wheat-bran soap.
 
@@ -110,6 +117,6 @@ Single amenities in rigid kraft card boxes — dental, comb, shower cap, vanity 
 
 ---
 
-**Customization available across all series:** logo embroidery / printing, embossing, custom pouch and box artwork, custom formulation and eco materials. See [OEM & Custom Logo](../oem.md).
+**Customization available across all series:** logo embroidery / printing, embossing, custom pouch and box artwork, custom formulation and eco materials. See [OEM & Custom Logo](/oem.html).
 
-[← Full catalog](./index.md) · [Bath & Body](./bath-body.md) · [Back to Home](../README.md)
+[← Full catalog](/products/index.html) · [Bath & Body](/products/bath-body.html) · [Back to Home](/)

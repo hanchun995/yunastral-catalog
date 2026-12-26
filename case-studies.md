@@ -1,3 +1,10 @@
+---
+layout: default
+title: "Hotel Amenity Program Specifications — 4 Export Cases"
+description: "Anonymized export programs with published volumes: Malaysia 450,000 pcs/yr, Saudi Arabia 120,000 sets/yr, Kazakhstan 240,000 pcs/order, Russia 150,000 pcs/2×40HQ."
+canonical: "https://www.yunastral.com/case-studies"
+---
+
 # Selected Projects
 
 Real programs we have produced — anonymized at our clients' request. No brand names, no logo walls: just what was ordered, at what volume, and what it solved.
@@ -40,4 +47,4 @@ One agent sourcing for several regional hotels: dental kits and bath bottles fro
 
 ---
 
-[← Back to Home](./README.md) · [About Us](./about.md) · [Contact](./contact.md)
+[← Back to Home](/) · [About Us](/about.html) · [Contact](/contact.html)

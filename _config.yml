@@ -1,5 +1,10 @@
 title: Yunastral — Hotel Amenities Catalog
-description: Disposable hotel amenities manufacturer in Yangzhou, China. Slippers, guest amenity kits, bath & body, linen and eco programs.
+description: Disposable hotel amenities manufacturer in Hangji, Yangzhou, China. Slippers, guest amenity kits, bath and body products, eco amenities, bed linen and disposable room supplies with custom logo and private label.
 url: "https://catalog.yunastral.com"
-baseurl: "/"
-theme: minima
+baseurl: ""
+markdown: kramdown
+kramdown:
+  auto_ids: true
+exclude:
+  - PUBLISHING.md
+  - _build_notes.md

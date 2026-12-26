@@ -1,8 +1,15 @@
+---
+layout: default
+title: "OEM Custom Logo Hotel Amenities — MOQ, Sampling & Lead Time"
+description: "Custom logo hotel amenities: embroidery, printing, embossing, custom packaging and formulations. MOQ 5,000 pcs, free artwork proof in 24–48 h, 4–6 weeks total."
+canonical: "https://www.yunastral.com/oem"
+---
+
 # OEM & Custom Hotel Amenities With Your Logo
 
 We manufacture hotel slippers, dental kits, shaving kits, bath bottles and soap bars under your brand. Logo printing, custom packaging and custom formulations — all from our own factory, with artwork proof before you pay.
 
-[View Product Range →](./products/index.md)
+[View Product Range →](/products/index.html)
 
 ---
 
@@ -43,7 +50,7 @@ Slipper thickness, sole hardness, brush bristle firmness, soap weight, bottle vo
 ### Eco Materials — Without Changing Your Design
 The same products can be produced in lower-impact materials: wheat straw and bamboo, kraft, recycled-board or recyclable paper packaging, rPET and sugarcane bio-PE bottles, recycled fleece slippers and biodegradable soles.
 
-[See eco series →](./products/eco-amenities.md)
+[See eco series →](/products/eco-amenities.html)
 
 ---
 
@@ -92,4 +99,4 @@ Send product, quantity and logo — we reply with price, MOQ and lead time withi
 
 ---
 
-[← Back to Home](./README.md) · [About Us](./about.md) · [FAQ](./faq.md)
+[← Back to Home](/) · [About Us](/about.html) · [FAQ](/faq.html)

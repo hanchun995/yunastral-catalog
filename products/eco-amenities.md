@@ -1,3 +1,10 @@
+---
+layout: default
+title: "Eco-Friendly Hotel Amenities — Bamboo, Kraft, rPET | Yunastral"
+description: "Biodegradable bamboo toothbrush sets, wheat-straw, kraft paper, stone paper, rPET and bio-PE hotel amenities with per-SKU material documentation."
+canonical: "https://www.yunastral.com/eco-hotel-amenities"
+---
+
 # Eco Amenities
 
 Kraft paper, bamboo, wheat straw, linen and rPET programmes — the same product lines produced in lower-impact materials, without changing your design language.
@@ -31,6 +38,6 @@ Kraft paper, bamboo, wheat straw, linen and rPET programmes — the same product
 
 - Eco lines typically cost 10–30% more than standard lines; the premium narrows above 20,000 pieces per item.
 - Material documentation is supplied per SKU, so environmental claims on your own website can be traced back to the specification we ship.
-- See also the [Kraft Paper](./amenity-kits.md#kraft-paper-amenity-kit-series), [Wheat-Straw Frosted](./amenity-kits.md#wheat-straw-frosted-amenity-kit-series) and [Stone Paper](./amenity-kits.md#stone-paper-amenity-kit-series) kit series.
+- See also the [Kraft Paper](/products/amenity-kits.html#kraft-paper-amenity-kit-series), [Wheat-Straw Frosted](/products/amenity-kits.html#wheat-straw-frosted-amenity-kit-series) and [Stone Paper](/products/amenity-kits.html#stone-paper-amenity-kit-series) kit series.
 
-[← Full catalog](./index.md) · [Bath & Body](./bath-body.md) · [Back to Home](../README.md)
+[← Full catalog](/products/index.html) · [Bath & Body](/products/bath-body.html) · [Back to Home](/)

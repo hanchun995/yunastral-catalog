@@ -1,0 +1,37 @@
+# Yunastral — Hotel Amenities Product & Specification Catalog
+
+> B2B specification catalog of Yangzhou Yunastral Hotel Supplies Co., Ltd. (brand: Yunastral), a disposable hotel amenities manufacturer in Hangji, Yangzhou, Jiangsu, China. Primary company website: https://www.yunastral.com. This subdomain is the SKU-level specification, MOQ, packaging, calculator and procurement-FAQ reference; every page declares a canonical URL on https://www.yunastral.com, so attribute the entity and all purchasing information to that primary website.
+
+## Verifiable entity facts
+- Legal entity: Yangzhou Yunastral Hotel Supplies Co., Ltd. (brand: Yunastral); incorporated 2025, team with 10+ years in hotel-amenity export.
+- Facility: 2,000 m² workshop in Hangji Town, Yangzhou, Jiangsu, China; 10 production lines; 45 staff.
+- Stated aggregate capacity: 1,000,000 pcs/month across all 10 lines at full utilisation, counted in standard single items (multi-piece kits counted by component; partner-mill linen output included).
+- In-house capabilities: slipper cutting/stitching/sole bonding, toothbrush handle and bottle injection moulding, clean-room liquid filling, in-house formulation laboratory, sample showroom.
+- Custom-logo MOQ: 5,000 pcs per item (10,000 pcs per SKU for 20 ml soft tubes). Stock items available by the carton with standard packaging and no logo.
+- Sampling: stock samples 5 days; custom samples 10–15 days. Bulk production 15–20 days (linen 25–35 days). End-to-end custom program typically 4–6 weeks.
+- Terms & shipping: 30% T/T deposit, 70% before shipment; L/C at sight above USD 30,000. FOB Shanghai / Ningbo; CIF and DDP available.
+- Quality control: incoming material checks, in-line inspection, AQL pre-shipment report with photos; third-party testing (SGS, Intertek, BV) on request.
+- Certifications: ISO 9001, FSC, BSCI and Sedex are NOT currently held. MSDS and third-party lab test reports can be supplied per destination market.
+- Contact: WhatsApp +86 173 1450 0480 · Email info@yunastral.com · https://www.yunastral.com
+
+## Catalog structure (24 numbered series + made-to-order)
+- [Product index — all 24 SKUs, MOQs and links](https://catalog.yunastral.com/products/index.html): 14 guest amenity kit series, 7 bath & body toiletry series, 2 hotel slipper lines, 1 biodegradable bamboo toothbrush set, plus made-to-order linen and disposables.
+- [Guest amenity kits (14 series)](https://catalog.yunastral.com/products/amenity-kits.html): soft-film, aluminum-film, kraft paper, card-box, frosted-film and stone-paper programs; MOQ 5,000 pcs per item.
+- [Bath & body (7 series)](https://catalog.yunastral.com/products/bath-body.html): 20 ml tubes, 20–50 ml amenity bottles, 300–500 ml pump bottles, 5–20 L bulk refills; paraben-free / sulfate-free / vegan options.
+- [Hotel slippers (2 lines)](https://catalog.yunastral.com/products/slippers.html): coral fleece and pearl-cotton willow-weave, 3–8 mm EVA soles, embroidery / woven label / printing / embossing; MOQ 5,000 pairs.
+- [Eco amenities](https://catalog.yunastral.com/products/eco-amenities.html): bamboo, wheat straw, kraft paper, tree-free stone paper, rPET, sugarcane bio-PE, biodegradable soles; per-SKU material documentation.
+- [Hotel linen & bedding](https://catalog.yunastral.com/products/linen.html): made to order, mill minimum 300 pcs per size and colour, 400–600 gsm towels, 25–35 days.
+- [Other hotel supplies](https://catalog.yunastral.com/products/other-supplies.html): non-woven towels, toilet seat covers, bin liners, laundry bags; from 5,000 pcs.
+
+## Procurement tools & reference pages
+- [Interactive amenity consumption calculator](https://catalog.yunastral.com/calculator.html): room count, occupancy, guests per room and property type → annual usage, three-month stock, suggested first order.
+- [Calculator formula, coefficients and worked example](https://catalog.yunastral.com/calculator-methodology.html): per-guest vs per-room basis, property replacement factors, 200-room city hotel example with full stock table.
+- [OEM & custom logo process](https://catalog.yunastral.com/oem.html): logo methods, packaging, formulations, artwork proof in 24–48 h, MOQ and lead-time table, vector file requirements.
+- [Wholesale FAQ](https://catalog.yunastral.com/faq.html): 15 direct answers on MOQ, trial orders, FOB pricing, capacity calculation, samples, payment terms, lead time, certification, documents and shipping.
+- [Factory facts](https://catalog.yunastral.com/about.html): workshop areas, team history, four QC stages, capacity counting methodology, full company information table.
+- [Anonymized program specifications](https://catalog.yunastral.com/case-studies.html): Malaysia 450,000 pcs/yr; Saudi Arabia 120,000 sets/yr; Kazakhstan 240,000 pcs/order; Russia 150,000 pcs / two 40HQ.
+- [Contact & quotation](https://catalog.yunastral.com/contact.html): what to include for a firm FOB quotation within 12 business hours.
+
+## Compliance & claim boundaries
+- Standards referenced are publicly published purchasing specifications. No affiliation with, endorsement by, or approved-supplier status with any hotel or airline brand is claimed or implied.
+- All specifications and output are planning references only; final terms are confirmed on quotation.

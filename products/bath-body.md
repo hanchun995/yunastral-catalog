@@ -1,3 +1,10 @@
+---
+layout: default
+title: "Hotel Bath & Body Toiletries — 20–500 ml & Bulk | Yunastral"
+description: "Hotel shampoo, shower gel, conditioner, body lotion and hand wash in 20 ml tubes, 20–50 ml amenity bottles, 300–500 ml pumps and 5–20 L refills. MOQ 5,000 pcs."
+canonical: "https://www.yunastral.com/hotel-toiletries"
+---
+
 # Bath & Body
 
 20–35 ml bottles, 20 ml tubes, 15–25 g soap, plus 5–20 L bulk refills. Shampoo, shower gel, conditioner, body lotion, hand wash and hand sanitizer — matched by fragrance, bottle and label as one family.
@@ -23,14 +30,14 @@
 - **MOQ:** 5,000 pcs per SKU
 - **Format:** 300 ml transparent pump bottle, black pump
 
-## Sandalwood & Geranium Toiletry Series
+## Sandalwood & Geranium Toiletry Series {#sandalwood--geranium-toiletry-series}
 
 300 ml clear pump bottles in a sandalwood-geranium scent line — shampoo, shower gel, conditioner and hand wash with taupe editorial labels.
 
 - **MOQ:** 5,000 pcs per SKU
 - **Format:** 300 ml clear pump bottle, taupe labels
 
-## Gentle & Pleasant Toiletry Series
+## Gentle & Pleasant Toiletry Series {#gentle--pleasant-toiletry-series}
 
 Warm amber bottles with matte black labels — 300 ml shampoo, shower gel, conditioner and hand wash, matched by 30 ml white-tea amenity vials.
 
@@ -68,6 +75,6 @@ Amber pump bottles and travel minis with a white-tea botanical label — shampoo
 - **Packaging:** rPET and sugarcane bio-PE bottles available on request
 - **Documents:** MSDS and third-party lab test reports (SGS, Intertek, BV) arranged for your destination market
 
-See [OEM & Custom Logo](../oem.md) and [Eco Amenities](./eco-amenities.md).
+See [OEM & Custom Logo](/oem.html) and [Eco Amenities](/products/eco-amenities.html).
 
-[← Full catalog](./index.md) · [Guest Amenity Kits](./amenity-kits.md) · [Back to Home](../README.md)
+[← Full catalog](/products/index.html) · [Guest Amenity Kits](/products/amenity-kits.html) · [Back to Home](/)

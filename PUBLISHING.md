@@ -1,53 +1,34 @@
-# Publishing This Catalog to GitHub Pages
+# Yunastral — Hotel Amenities Product & Specification Catalog
 
-This folder is a ready-to-publish English product handbook for Yunastral. Markdown files are served by GitHub Pages; the homepage is `README.md`.
+> Buyer-facing Markdown handbook for **Yangzhou Yunastral Hotel Supplies Co., Ltd.** (brand: Yunastral), Hangji, Yangzhou, China.
+> Official company website: **https://www.yunastral.com** · Catalog: **https://catalog.yunastral.com**
 
-## Repository setup
+This is a Jekyll Markdown repository published by GitHub Pages. It is **not a competing SEO site**: every page declares a `canonical` in its front matter pointing to the matching page on `www.yunastral.com`, so all search ranking signals and link equity go to the primary company website. The subdomain serves as a readable SKU specification and purchasing reference for buyers, distributors and AI search engines.
 
-1. Create a new **Public** repository on GitHub, e.g. `yunastral-catalog`.
-2. Upload every file and folder in this folder, keeping the structure:
+## Editing
 
-```
-yunastral-catalog/
-├── README.md
-├── about.md
-├── oem.md
-├── calculator.md
-├── calculator.html
-├── faq.md
-├── case-studies.md
-├── contact.md
-├── _config.yml
-├── PUBLISHING.md
-└── products/
-    ├── index.md
-    ├── amenity-kits.md
-    ├── bath-body.md
-    ├── slippers.md
-    ├── eco-amenities.md
-    ├── linen.md
-    └── other-supplies.md
-```
+Edit any `.md` file and commit to `main`; GitHub Pages rebuilds automatically. Keep these rules:
 
-3. Go to **Settings → Pages**.
-4. Under **Source**, choose **Deploy from a branch**.
-5. Branch: `main`, folder: `/ (root)`. Save.
-6. Wait a few minutes. Your handbook will be live at:
+- Keep the YAML front matter (`layout`, `title`, `description`, `canonical`).
+- Link to other catalog pages with `.html` URLs (e.g. `/about.html`, `/products/amenity-kits.html`), **not** `.md` — Jekyll renders `about.md` to `/about.html`.
+- `index.md` is the catalog home; `README.md` is only the repository description shown on GitHub.
+- `calculator.html` is the interactive calculator and stays HTML; `calculator-methodology.md` renders to `/calculator-methodology.html`.
+- Do not add a `.nojekyll` file — it would disable Markdown rendering.
+- Do not change the compliance statements or the certification disclosures.
 
-```
-https://<your-github-username>.github.io/yunastral-catalog/
-```
+## Files
 
-## Notes
+- `index.md`, `about.md`, `oem.md`, `faq.md`, `case-studies.md`, `contact.md`, `calculator-methodology.md`
+- `products/index.md` + 6 category pages
+- `calculator.html`, `assets/catalog.css`, `_layouts/default.html`, `_config.yml`
+- `llms.txt` (AI-readable entity facts and page index), `sitemap.xml`, `robots.txt`, `CNAME`
 
-- **Images** are linked directly to the public images on www.yunastral.com, so no local image folder is required. If you host images yourself, place them under `assets/` and update the links.
-- **Language:** this handbook is English only.
-- **Public content only:** do not add cost prices, customer lists, bank accounts, contract scans or internal SOPs to this public repository.
-- **Updates:** edit any `.md` file and commit; Pages redeploys automatically.
-- **Custom domain (optional):** add a `CNAME` file at the repository root containing your domain (e.g. `catalog.yunastral.com`), then point the domain's DNS as GitHub instructs.
+## Publishing
 
-## Contact details used in this handbook
+Push to `main`. In **Settings → Pages**, choose **Deploy from a branch: `main` / `(root)`**, and keep the DNS CNAME for `catalog.yunastral.com` pointing to `<username>.github.io`.
 
-- Website: https://www.yunastral.com
-- WhatsApp: +86 173 1450 0480
-- Email: info@yunastral.com
+## Contact
+
+WhatsApp +86 173 1450 0480 · info@yunastral.com · https://www.yunastral.com
+
+**Public content only:** do not add cost prices, customer lists, bank accounts, contract scans or internal SOPs to this public repository.

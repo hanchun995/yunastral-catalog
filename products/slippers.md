@@ -1,3 +1,10 @@
+---
+layout: default
+title: "Disposable Hotel Slippers Manufacturer — 3–8 mm EVA | Yunastral"
+description: "Coral fleece, pearl cotton, waffle and linen hotel slippers, closed or open toe, 3–8 mm EVA soles. Custom embroidery or woven label from 5,000 pairs."
+canonical: "https://www.yunastral.com/hotel-slippers"
+---
+
 # Hotel Slippers
 
 Coral fleece, pearl cotton, waffle or linen uppers — closed or open toe, with EVA soles from 3–8 mm. Custom logo by embroidery, woven label, printing or embossing from 5,000 pairs.
@@ -40,4 +47,4 @@ Open-heel coral fleece slippers on a 7 mm odour-free EVA sole — 29 cm, individ
 - **Sizing:** standard and custom sizes on request
 - **Packaging:** individual OPP bag, paper envelope, non-woven pouch or printed box
 
-[← Full catalog](./index.md) · [Eco Amenities](./eco-amenities.md) · [Back to Home](../README.md)
+[← Full catalog](/products/index.html) · [Eco Amenities](/products/eco-amenities.html) · [Back to Home](/)

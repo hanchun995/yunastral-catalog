@@ -1,3 +1,10 @@
+---
+layout: default
+title: "Wholesale Hotel Amenities FAQ — MOQ, Samples, Shipping"
+description: "Answers to 15 B2B buyer questions: 5,000 pcs MOQ, FOB pricing, samples, T/T & L/C terms, 15–20 day lead time, certifications, MSDS and shipping."
+canonical: "https://www.yunastral.com/faq"
+---
+
 # Wholesale FAQ
 
 Everything buyers ask before placing a wholesale hotel amenities order — MOQ, how pricing works, samples, payment terms, lead time, certification and shipping.
@@ -69,4 +76,4 @@ Yes, in two different ways. Disposable room supplies — non-woven bath and hand
 
 ---
 
-[← Back to Home](./README.md) · [Contact & Quotation](./contact.md) · [OEM & Custom Logo](./oem.md)
+[← Back to Home](/) · [Contact & Quotation](/contact.html) · [OEM & Custom Logo](/oem.html)

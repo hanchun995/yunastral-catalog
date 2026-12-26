@@ -1,3 +1,10 @@
+---
+layout: default
+title: "Hotel Linen & Towels Made to Order — 400–600 gsm | Yunastral"
+description: "Made-to-order hotel pillowcases, sheets, mattress protectors and 400–600 gsm bath towels, woven in Jiangsu. Mill minimum 300 pcs per size and colour."
+canonical: "https://www.yunastral.com/hotel-linen"
+---
+
 # Hotel Linen & Bedding
 
 **Made to order — quoted against your specification.** No fixed SKUs in this category: send the size, weight, material and packing you use today, or a sample, and we quote line by line against it with a pre-production sample before bulk.
@@ -30,4 +37,4 @@ Bed linen and towels are woven at partner mills in the Jiangsu textile cluster, 
 4. Quantity per item
 5. Destination port
 
-[← Full catalog](./index.md) · [Other Hotel Supplies](./other-supplies.md) · [Back to Home](../README.md)
+[← Full catalog](/products/index.html) · [Other Hotel Supplies](/products/other-supplies.html) · [Back to Home](/)

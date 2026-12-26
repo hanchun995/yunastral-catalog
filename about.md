@@ -1,3 +1,10 @@
+---
+layout: default
+title: "Yunastral Factory Facts — 2,000 m², 10 Lines, Yangzhou"
+description: "Procurement facts for Yangzhou Yunastral Hotel Supplies Co., Ltd.: Hangji workshop, 2,000 m², 10 lines, 45 staff, 1,000,000 pcs/month capacity and QC stages."
+canonical: "https://www.yunastral.com/about"
+---
+
 # About Yunastral
 
 A first-class hotel amenities supplier, manufacturing in the Hangji amenity cluster of Yangzhou, Jiangsu, China.
@@ -92,4 +99,4 @@ Material documentation is supplied per SKU, so any environmental claim on your o
 
 ---
 
-[← Back to Home](./README.md) · [OEM & Custom Logo](./oem.md) · [FAQ](./faq.md)
+[← Back to Home](/) · [OEM & Custom Logo](/oem.html) · [FAQ](/faq.html)
