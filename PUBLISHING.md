@@ -11,7 +11,7 @@ Edit any `.md` file and commit to `main`; GitHub Pages rebuilds automatically. K
 
 - Keep the YAML front matter (`layout`, `title`, `description`, `canonical`).
 - Link to other catalog pages with `.html` URLs (e.g. `/about.html`, `/products/amenity-kits.html`), **not** `.md` — Jekyll renders `about.md` to `/about.html`.
-- `index.md` is the catalog home; `README.md` is only the repository description shown on GitHub.
+- `index.md` is the catalog home; `README.md` is the buyer-facing GitHub repository description and is excluded from the Jekyll build (so it will not become `/README.html`). Technical publishing notes live in this file.
 - `calculator.html` is the interactive calculator and stays HTML; `calculator-methodology.md` renders to `/calculator-methodology.html`.
 - Do not add a `.nojekyll` file — it would disable Markdown rendering.
 - Do not change the compliance statements or the certification disclosures.

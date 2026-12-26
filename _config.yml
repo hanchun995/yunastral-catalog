@@ -6,5 +6,6 @@ markdown: kramdown
 kramdown:
   auto_ids: true
 exclude:
+  - README.md
   - PUBLISHING.md
   - _build_notes.md
