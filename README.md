@@ -83,4 +83,4 @@ Your hotel logo on slippers, kits, bottles and packaging, from 5,000 pcs.
 
 ---
 
-© 2025 Yangzhou Yunastral Hotel Supplies Co., Ltd. All specifications are for reference only; final terms are confirmed on quotation.
+© 2026 Yangzhou Yunastral Hotel Supplies Co., Ltd. All specifications are for reference only; final terms are confirmed on quotation.
