@@ -85,6 +85,7 @@ Your hotel logo on slippers, kits, bottles and packaging, from 5,000 pcs.
 - **WhatsApp:** [+86 173 1450 0480](https://wa.me/8617314500480)
 - **Email:** [info@yunastral.com](mailto:info@yunastral.com)
 - **Location:** Hangji Town, Yangzhou, Jiangsu, China
+- **Social (DM "CATALOG"):** [Facebook](https://www.facebook.com/yunastral.supply) · [Instagram](https://www.instagram.com/yunastral.supply) · [LinkedIn](https://www.linkedin.com/company/yunastral-supply) · [TikTok](https://www.tiktok.com/@yunastral.supply) · [YouTube](https://www.youtube.com/@yunastral.supply) · [X](https://x.com/yunastralsupply)
 
 **MOQ 5,000 pcs · Free logo mockup · Reply within 12 hours**
 

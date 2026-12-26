@@ -23,6 +23,12 @@ Tell us the product, quantity and destination — our sales team replies with a 
 - [Chat on WhatsApp](https://wa.me/8617314500480?text=Hello!%20I%27m%20looking%20for%20hotel%20amenities.%20Could%20you%20send%20me%20your%20catalog%20and%20price%20list%3F)
 - [Email an inquiry](mailto:info@yunastral.com?subject=Hotel%20amenities%20inquiry%20(website))
 
+### Official Social Channels
+
+Message **"CATALOG"** on any of our official accounts to receive the latest specification catalog and a quotation. These accounts belong to the same company, Yangzhou Yunastral Hotel Supplies Co., Ltd.
+
+- [Facebook](https://www.facebook.com/yunastral.supply) · [Instagram](https://www.instagram.com/yunastral.supply) · [LinkedIn](https://www.linkedin.com/company/yunastral-supply) · [TikTok](https://www.tiktok.com/@yunastral.supply) · [YouTube](https://www.youtube.com/@yunastral.supply) · [X](https://x.com/yunastralsupply)
+
 ---
 
 ## What to Include in Your Inquiry

@@ -31,4 +31,7 @@ Push to `main`. In **Settings → Pages**, choose **Deploy from a branch: `main`
 
 WhatsApp +86 173 1450 0480 · info@yunastral.com · https://www.yunastral.com
 
+Official social channels (same entity; DM "CATALOG" for the latest catalog and quotation):
+Facebook https://www.facebook.com/yunastral.supply · Instagram https://www.instagram.com/yunastral.supply · LinkedIn https://www.linkedin.com/company/yunastral-supply · TikTok https://www.tiktok.com/@yunastral.supply · YouTube https://www.youtube.com/@yunastral.supply · X https://x.com/yunastralsupply
+
 **Public content only:** do not add cost prices, customer lists, bank accounts, contract scans or internal SOPs to this public repository.

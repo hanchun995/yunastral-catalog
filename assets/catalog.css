@@ -60,4 +60,7 @@ font-weight:700;font-size:.9rem;border:1px solid transparent}
 font-size:.85rem;color:var(--muted)}
 .site-foot a{color:var(--link);text-decoration:none}
 .site-foot p{margin:4px 0}
+.social-links{display:flex;gap:6px 14px;flex-wrap:wrap;align-items:center;margin-top:6px}
+.social-links a{font-weight:600}
+.social-links a:hover{text-decoration:underline}
 @media(max-width:720px){.article{padding:22px 18px 28px}.site-head .wrap{padding-top:12px;padding-bottom:12px}}
